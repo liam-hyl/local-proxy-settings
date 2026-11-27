@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local proxy notice",
+    "description": "Tells the model in every conversation that a local network proxy is available, and adds a port field to Settings → General. It supplies instructions only and changes no environment or tool settings."
+  }
+}
